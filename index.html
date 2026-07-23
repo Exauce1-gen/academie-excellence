@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Académie Excellence — Former les leaders de demain</title>
+<meta name="description" content="Académie Excellence, établissement d'enseignement supérieur reconnu pour la qualité de son corps professoral, ses diplômes accrédités et l'insertion professionnelle de ses diplômés.">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+
+<!-- Polices Google Fonts : Fraunces (titres académiques), Manrope (texte), Space Grotesk (chiffres) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================ -->
+<!-- PRÉCHARGEUR (LOADER)                          -->
+<!-- ============================================ -->
+<div class="loader" id="loader">
+  <div class="loader-crest">
+    <img src="images/logo.svg" alt="" width="64" height="64">
+  </div>
+  <div class="loader-bar"><span></span></div>
+  <p class="loader-text">Académie Excellence</p>
+</div>
+
+<!-- ============================================ -->
+<!-- NAVIGATION                                    -->
+<!-- ============================================ -->
+<header class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="#accueil" class="brand">
+      <img src="images/logo.svg" alt="Blason Académie Excellence" class="brand-crest">
+      <span class="brand-text">
+        <strong>Académie</strong>
+        <em>Excellence</em>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#accueil" class="active">Accueil</a>
+      <a href="#pourquoi">Pourquoi nous</a>
+      <a href="#formations">Formations</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#actualites">Actualités</a>
+      <a href="#temoignages">Témoignages</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="nav-cta">Nous contacter</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================================ -->
+  <!-- 1. HERO SECTION                               -->
+  <!-- ============================================ -->
+  <section class="hero" id="accueil">
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1600&q=80" alt="Étudiants souriants sur le campus de l'Académie Excellence" loading="eager">
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-content">
+      <p class="eyebrow reveal-up">Établissement d'enseignement supérieur — Accrédité</p>
+      <h1 class="reveal-up">
+        Cultivons l'excellence,<br>
+        <span class="highlight">bâtissons l'avenir</span> de l'Afrique
+      </h1>
+      <svg class="sash-underline reveal-up" viewBox="0 0 320 24" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M2 18 C 80 4, 240 4, 318 18" />
+      </svg>
+      <p class="hero-subtitle reveal-up">
+        L'Académie Excellence forme depuis des années des professionnels compétents,
+        rigoureux et prêts à relever les défis d'un monde en mouvement.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#contact" class="btn btn-outline-light">Nous contacter</a>
+        <a href="#inscription" class="btn btn-gold">S'inscrire</a>
+      </div>
+    </div>
+
+    <a href="#pourquoi" class="scroll-cue" aria-label="Défiler vers le bas">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- Séparateur décoratif motif tissage -->
+  <div class="weave-divider" aria-hidden="true"></div>
+
+  <!-- ============================================ -->
+  <!-- 2. POURQUOI NOUS CHOISIR                      -->
+  <!-- ============================================ -->
+  <section class="section" id="pourquoi">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">Notre différence</p>
+        <h2>Pourquoi choisir l'Académie Excellence</h2>
+        <p class="section-lead">Quatre engagements qui font, chaque année, la différence pour nos étudiants.</p>
+      </div>
+
+      <div class="grid grid-4">
+
+        <div class="feature-card reveal-up">
+          <div class="feature-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6 4 15l20 9 16-7.2V28" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 21v9c0 4 5.4 7 12 7s12-3 12-7v-9" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Enseignants qualifiés</h3>
+          <p>Un corps professoral composé de docteurs, praticiens et experts reconnus dans leur domaine.</p>
+        </div>
+
+        <div class="feature-card reveal-up">
+          <div class="feature-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4 44 14 24 24 4 14 24 4Z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 20v10c0 4.4 5.4 8 12 8s12-3.6 12-8V20" stroke="currentColor" stroke-width="2.4"/></svg>
+          </div>
+          <h3>Diplômes reconnus</h3>
+          <p>Des filières accréditées, reconnues par l'État et respectées sur le marché de l'emploi.</p>
+        </div>
+
+        <div class="feature-card reveal-up">
+          <div class="feature-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="19" stroke="currentColor" stroke-width="2.4"/><path d="M24 14v10l7 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Excellente pédagogie</h3>
+          <p>Une pédagogie active, mêlant théorie, pratique et suivi personnalisé de chaque étudiant.</p>
+        </div>
+
+        <div class="feature-card reveal-up">
+          <div class="feature-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M14 42V22a10 10 0 0 1 20 0v20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="6" y="30" width="8" height="12" rx="1.5" stroke="currentColor" stroke-width="2.4"/><rect x="34" y="30" width="8" height="12" rx="1.5" stroke="currentColor" stroke-width="2.4"/><path d="M20 42V14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Insertion professionnelle</h3>
+          <p>Un service carrière dédié, des stages en entreprise et un réseau d'anciens actif.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 3. NOS FORMATIONS                             -->
+  <!-- ============================================ -->
+  <section class="section section-alt" id="formations">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">Filières</p>
+        <h2>Nos formations</h2>
+        <p class="section-lead">Huit filières professionnalisantes, du BTS au Master, pensées pour les métiers de demain.</p>
+      </div>
+
+      <div class="grid grid-4 formations-grid">
+
+        <article class="formation-card reveal-up">
+          <div class="formation-media">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="Formation en Informatique" loading="lazy">
+          </div>
+          <div class="formation-body">
+            <span class="formation-tag">Licence · Master</span>
+            <h3>Informatique</h3>
+            <p>Développement logiciel, cybersécurité, intelligence artificielle.</p>
+          </div>
+        </article>
+
+        <article class="formation-card reveal-up">
+          <div class="formation-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80" alt="Formation en Gestion" loading="lazy">
+          </div>
+          <div class="formation-body">
+            <span class="formation-tag">Licence · Master</span>
+            <h3>Gestion</h3>
+            <p>Management d'entreprise, finance et gestion de projets.</p>
+          </div>
+        </article>
+
+        <article class="formation-card reveal-up">
+          <div class="formation-media">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=80" alt="Formation en Droit" loading="lazy">
+          </div>
+          <div class="formation-body">
+            <span class="formation-tag">Licence · Master</span>
+            <h3>Droit</h3>
+            <p>Droit privé, droit des affaires et droit public.</p>
+          </div>
+        </article>
+
+        <article class="formation-card reveal-up">
+          <div class="formation-media">
+            <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=600&q=80" alt="Formation en Marketing" loading="lazy">
+          </div>
+          <div class="formation-body">
+            <span class="formation-tag">Licence · Master</span>
+            <h3>Marketing</h3>
+            <p>Marketing digital, communication et stratégie de marque.</p>
+          </div>
+        </article>
+
+        <article class="formation-card reveal-up">
+          <div class="formation-media">
+            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80" alt="Formation en Génie Civil" loading="lazy">
+          </div>
+          <div class="formation-body">
+            <span class="formation-tag">BTS · Licence</span>
+            <h3>Génie Civil</h3>
+            <p>Bâtiment, travaux publics et conduite de chantier.</p>
+          </div>
+        </article>
+
+        <article class="formation-card reveal-up">
+          <div class="formation-media">
+            <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80" alt="Formation en Électricité" loading="lazy">
+          </div>
+          <div class="formation-body">
+            <span class="formation-tag">BTS · Licence</span>
+            <h3>Électricité</h3>
+            <p>Électrotechnique, énergies renouvelables et automatisme.</p>
+          </div>
+        </article>
+
+        <article class="formation-card reveal-up">
+          <div class="formation-media">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=600&q=80" alt="Formation en Réseaux" loading="lazy">
+          </div>
+          <div class="formation-body">
+            <span class="formation-tag">BTS · Licence</span>
+            <h3>Réseaux &amp; Télécoms</h3>
+            <p>Administration réseaux, cloud et infrastructures télécoms.</p>
+          </div>
+        </article>
+
+        <article class="formation-card reveal-up">
+          <div class="formation-media">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80" alt="Formation en Comptabilité" loading="lazy">
+          </div>
+          <div class="formation-body">
+            <span class="formation-tag">BTS · Licence</span>
+            <h3>Comptabilité</h3>
+            <p>Comptabilité générale, fiscalité et audit financier.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 4. CHIFFRES CLÉS                              -->
+  <!-- ============================================ -->
+  <section class="stats" id="chiffres">
+    <div class="weave-divider weave-divider-top" aria-hidden="true"></div>
+    <div class="container">
+      <div class="grid grid-4 stats-grid">
+        <div class="stat-item reveal-up">
+          <span class="stat-number" data-target="5000" data-suffix="+">0</span>
+          <span class="stat-label">Étudiants</span>
+        </div>
+        <div class="stat-item reveal-up">
+          <span class="stat-number" data-target="120" data-suffix="+">0</span>
+          <span class="stat-label">Enseignants</span>
+        </div>
+        <div class="stat-item reveal-up">
+          <span class="stat-number" data-target="40" data-suffix="+">0</span>
+          <span class="stat-label">Filières</span>
+        </div>
+        <div class="stat-item reveal-up">
+          <span class="stat-number" data-target="95" data-suffix="%">0</span>
+          <span class="stat-label">Taux de réussite</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 5. GALERIE                                    -->
+  <!-- ============================================ -->
+  <section class="section" id="galerie">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">Campus</p>
+        <h2>Notre galerie</h2>
+        <p class="section-lead">Un aperçu de la vie étudiante et des infrastructures de l'Académie Excellence.</p>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <button class="gallery-item reveal-up" data-full="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" alt="Salle de classe moderne" loading="lazy">
+          <span class="gallery-caption">Salles de classe</span>
+        </button>
+        <button class="gallery-item reveal-up" data-full="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=600&q=80" alt="Cérémonie de remise de diplômes" loading="lazy">
+          <span class="gallery-caption">Cérémonie de graduation</span>
+        </button>
+        <button class="gallery-item reveal-up" data-full="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=600&q=80" alt="Étudiants travaillant sur ordinateur" loading="lazy">
+          <span class="gallery-caption">Laboratoire informatique</span>
+        </button>
+        <button class="gallery-item reveal-up" data-full="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="Bâtiment principal du campus" loading="lazy">
+          <span class="gallery-caption">Campus principal</span>
+        </button>
+        <button class="gallery-item reveal-up" data-full="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=600&q=80" alt="Étudiants en groupe de travail" loading="lazy">
+          <span class="gallery-caption">Travail en équipe</span>
+        </button>
+        <button class="gallery-item reveal-up" data-full="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1200&q=80">
+          <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=600&q=80" alt="Bibliothèque universitaire" loading="lazy">
+          <span class="gallery-caption">Bibliothèque</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 6. ACTUALITÉS                                 -->
+  <!-- ============================================ -->
+  <section class="section section-alt" id="actualites">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">À la une</p>
+        <h2>Nos actualités</h2>
+        <p class="section-lead">Toute l'actualité de l'Académie Excellence, semaine après semaine.</p>
+      </div>
+
+      <div class="grid grid-3">
+
+        <article class="news-card reveal-up">
+          <div class="news-media">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=700&q=80" alt="Rentrée académique" loading="lazy">
+            <span class="news-date"><strong>02</strong>Sept</span>
+          </div>
+          <div class="news-body">
+            <span class="formation-tag">Vie académique</span>
+            <h3>Nouvelle rentrée académique 2026-2027</h3>
+            <p>Découvrez le calendrier, les nouvelles filières et les modalités d'inscription pour la prochaine rentrée.</p>
+            <a href="#" class="news-link">Lire la suite →</a>
+          </div>
+        </article>
+
+        <article class="news-card reveal-up">
+          <div class="news-media">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=80" alt="Concours d'entrée" loading="lazy">
+            <span class="news-date"><strong>15</strong>Août</span>
+          </div>
+          <div class="news-body">
+            <span class="formation-tag">Admissions</span>
+            <h3>Concours d'entrée : ouverture des candidatures</h3>
+            <p>Le concours national d'entrée est ouvert. Places limitées, préparez votre dossier dès maintenant.</p>
+            <a href="#" class="news-link">Lire la suite →</a>
+          </div>
+        </article>
+
+        <article class="news-card reveal-up">
+          <div class="news-media">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=80" alt="Cérémonie de remise de diplômes" loading="lazy">
+            <span class="news-date"><strong>28</strong>Juin</span>
+          </div>
+          <div class="news-body">
+            <span class="formation-tag">Événement</span>
+            <h3>Cérémonie de remise des diplômes 2026</h3>
+            <p>Retour en images sur la cérémonie qui a célébré nos 1 200 nouveaux diplômés.</p>
+            <a href="#" class="news-link">Lire la suite →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 7. TÉMOIGNAGES                                -->
+  <!-- ============================================ -->
+  <section class="section testimonials" id="temoignages">
+    <div class="container">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">Ils témoignent</p>
+        <h2>La parole à nos étudiants</h2>
+      </div>
+
+      <div class="slider" id="slider">
+        <div class="slider-track" id="sliderTrack">
+
+          <div class="slide">
+            <svg class="quote-mark" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13.6C0 5.6 4.8 0.8 12.8 0L14.4 3.6C9.6 4.8 7.2 8 7.2 12.8H12.8V24H0ZM17.6 24V13.6C17.6 5.6 22.4 0.8 30.4 0L32 3.6C27.2 4.8 24.8 8 24.8 12.8H30.4V24H17.6Z"/></svg>
+            <p class="slide-text">« L'encadrement pédagogique et le suivi personnalisé m'ont permis de décrocher un stage puis un emploi dès l'obtention de mon diplôme. »</p>
+            <div class="slide-author">
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=100&q=80" alt="Portrait d'Aïcha K.">
+              <div>
+                <strong>Aïcha K.</strong>
+                <span>Licence Informatique, promotion 2025</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide">
+            <svg class="quote-mark" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13.6C0 5.6 4.8 0.8 12.8 0L14.4 3.6C9.6 4.8 7.2 8 7.2 12.8H12.8V24H0ZM17.6 24V13.6C17.6 5.6 22.4 0.8 30.4 0L32 3.6C27.2 4.8 24.8 8 24.8 12.8H30.4V24H17.6Z"/></svg>
+            <p class="slide-text">« Les enseignants sont exigeants mais toujours disponibles. C'est ici que j'ai vraiment appris à penser comme un professionnel. »</p>
+            <div class="slide-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Portrait de Moussa D.">
+              <div>
+                <strong>Moussa D.</strong>
+                <span>Master Gestion, promotion 2024</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide">
+            <svg class="quote-mark" viewBox="0 0 32 24" aria-hidden="true"><path d="M0 24V13.6C0 5.6 4.8 0.8 12.8 0L14.4 3.6C9.6 4.8 7.2 8 7.2 12.8H12.8V24H0ZM17.6 24V13.6C17.6 5.6 22.4 0.8 30.4 0L32 3.6C27.2 4.8 24.8 8 24.8 12.8H30.4V24H17.6Z"/></svg>
+            <p class="slide-text">« Le réseau d'anciens élèves m'a ouvert des portes que je n'imaginais même pas. Une école qui prépare vraiment à la vie active. »</p>
+            <div class="slide-author">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=100&q=80" alt="Portrait de Fatou N.">
+              <div>
+                <strong>Fatou N.</strong>
+                <span>Licence Droit, promotion 2025</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="slider-controls">
+          <button class="slider-arrow" id="prevSlide" aria-label="Témoignage précédent">‹</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-arrow" id="nextSlide" aria-label="Témoignage suivant">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 8. FAQ                                        -->
+  <!-- ============================================ -->
+  <section class="section section-alt" id="faq">
+    <div class="container container-narrow">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">Questions fréquentes</p>
+        <h2>Une question ? Nous répondons</h2>
+      </div>
+
+      <div class="accordion" id="accordion">
+
+        <div class="accordion-item reveal-up">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>Quelles sont les conditions d'admission ?</span>
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-panel">
+            <p>L'admission se fait sur étude de dossier (diplôme requis, relevés de notes) suivie, selon la filière, d'un concours d'entrée ou d'un entretien de motivation.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal-up">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>Les diplômes sont-ils reconnus par l'État ?</span>
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-panel">
+            <p>Oui. L'ensemble de nos filières est accrédité et nos diplômes sont pleinement reconnus par les autorités compétentes ainsi que par nos partenaires professionnels.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal-up">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>Proposez-vous des stages en entreprise ?</span>
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-panel">
+            <p>Chaque filière intègre des périodes de stage obligatoires, appuyées par notre service carrière et notre réseau de plus de 300 entreprises partenaires.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal-up">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>Existe-t-il des bourses ou facilités de paiement ?</span>
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-panel">
+            <p>Des bourses au mérite ainsi que des plans de paiement échelonnés sont proposés aux étudiants qui en font la demande auprès du service financier.</p>
+          </div>
+        </div>
+
+        <div class="accordion-item reveal-up">
+          <button class="accordion-trigger" aria-expanded="false">
+            <span>Comment se déroule la vie sur le campus ?</span>
+            <span class="accordion-icon"></span>
+          </button>
+          <div class="accordion-panel">
+            <p>Bibliothèque, laboratoires, clubs étudiants et associations rythment la vie du campus, dans un cadre sécurisé et propice à la réussite.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- 9. APPEL À L'ACTION                           -->
+  <!-- ============================================ -->
+  <section class="cta" id="inscription">
+    <div class="weave-divider weave-divider-top" aria-hidden="true"></div>
+    <div class="container cta-content reveal-up">
+      <h2>Rejoignez une école qui prépare réellement votre avenir.</h2>
+      <p>Les inscriptions pour la prochaine rentrée sont ouvertes. Faites le premier pas vers votre réussite.</p>
+      <a href="#contact" class="btn btn-gold btn-lg">S'inscrire maintenant</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================ -->
+<!-- FOOTER                                        -->
+<!-- ============================================ -->
+<footer class="footer" id="contact">
+  <div class="container footer-grid">
+
+    <div class="footer-col footer-brand">
+      <a href="#accueil" class="brand brand-footer">
+        <img src="images/logo.svg" alt="Blason Académie Excellence" class="brand-crest">
+        <span class="brand-text">
+          <strong>Académie</strong>
+          <em>Excellence</em>
+        </span>
+      </a>
+      <p>Former des esprits rigoureux, curieux et prêts à transformer l'Afrique de demain.</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2C16.5 3.1 15.4 3 14.2 3c-2.6 0-4.4 1.6-4.4 4.5v2.3H7v3.2h2.8v8h3.7Z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 8.2a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6Zm0 6.3a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5ZM16.9 8a.9.9 0 1 1-1.8 0 .9.9 0 0 1 1.8 0Z"/><path d="M17 3H7a4 4 0 0 0-4 4v10a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4V7a4 4 0 0 0-4-4Zm2.5 14a2.5 2.5 0 0 1-2.5 2.5H7A2.5 2.5 0 0 1 4.5 17V7A2.5 2.5 0 0 1 7 4.5h10A2.5 2.5 0 0 1 19.5 7v10Z"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.9 8.6H3.7V20h3.2V8.6ZM5.3 3.6a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM20.3 20h-3.2v-5.9c0-1.4-.5-2.3-1.7-2.3-1 0-1.5.6-1.8 1.3-.1.2-.1.5-.1.8V20h-3.2s.1-9.9 0-11.4H13v1.6a3.2 3.2 0 0 1 2.9-1.6c2.1 0 3.7 1.4 3.7 4.3V20Z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.6a2.7 2.7 0 0 0-1.9-1.9C18 5.2 12 5.2 12 5.2s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.6 28 28 0 0 0 2 12a28 28 0 0 0 .4 4.4 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.4ZM10 15V9l5.2 3-5.2 3Z"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Liens utiles</h4>
+      <ul>
+        <li><a href="#pourquoi">Pourquoi nous choisir</a></li>
+        <li><a href="#formations">Nos formations</a></li>
+        <li><a href="#galerie">Galerie</a></li>
+        <li><a href="#actualites">Actualités</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Formations phares</h4>
+      <ul>
+        <li><a href="#formations">Informatique</a></li>
+        <li><a href="#formations">Gestion</a></li>
+        <li><a href="#formations">Droit</a></li>
+        <li><a href="#formations">Marketing</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li>
+          <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5Z"/></svg>
+          <span>Avenue de l'Excellence, Quartier Universitaire, Cotonou, Bénin</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.5 21 3 13.5 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8Z"/></svg>
+          <span>+229 01 23 45 67 89</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2v.2l8 5.3 8-5.3V6H4Zm16 12V8.5l-7.4 4.9a1 1 0 0 1-1.2 0L4 8.5V18h16Z"/></svg>
+          <span>contact@academie-excellence.edu</span>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="weave-divider" aria-hidden="true"></div>
+
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> Académie Excellence. Tous droits réservés.</p>
+    <p class="footer-credit">Site fictif de démonstration — maquette pédagogique.</p>
+  </div>
+</footer>
+
+<!-- Bouton retour en haut -->
+<button class="back-to-top" id="backToTop" aria-label="Retour en haut">
+  <svg viewBox="0 0 24 24"><path d="M12 5l-7 7h4v7h6v-7h4z"/></svg>
+</button>
+
+<!-- Boîte lumière (lightbox) pour la galerie -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Fermer">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
